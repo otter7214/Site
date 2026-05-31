@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport">
+    <link rel="stylesheet" href="../static/css/style.css">
+    <title>르테</title>
+</head>
+<body>
+    <div class="top-bar">
+        <img src="../static/images/path1-14.svg" class="logo"/>
+        <div class="menu"><a href="{{ url_for('home') }}">Home</a></div>
+        <div class="menu"><a href="{{ url_for('home') }}">Introduce</a></div>
+        <div class="menu"><a href="{{ url_for('home') }}">Portfolio</a></div>
+        <div class="menu"><a href="{{ url_for('home') }}">Contact</a></div>
+    </div>
+    <div class="content">{{ content | safe }}</div>
+</body>
+</html>
